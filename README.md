@@ -13,7 +13,7 @@ Most of my experience comes from self-learning, experimenting, and shipping proj
 
 Currently, I’m focusing on improving my skills in fullstack development, system design, and AI engineering.
 
-- 🛠 Tech Stack: React · Node · TypeScript · Springboot · Flask · MongoDB · MySQL
+- 🛠 Tech Stack: React · Node · Flutter · ASP.NET · Springboot · Flask · MongoDB · MySQL
 - 🚀 Experience With: VPS deployment, Docker, REST APIs, CI/CD, PayloadCMS, WordPress, and game server development
 - 📚 Currently Learning: AI engineering, scalable backend architecture, and improving English for technical communication
 - 🎯 Goal: Become a strong fullstack/AI engineer and work on products used by real users  
@@ -36,7 +36,7 @@ Currently, I’m focusing on improving my skills in fullstack development, syste
 
 ### 🧰 Languages & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,postgres,tailwind,github,flask,supabase,wordpress" style="poin-events:none;"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,mysql,tailwind,github,flutter,flask,supabase,dotnet" style="poin-events:none;"/>
 </p>
 
 ---
